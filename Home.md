@@ -9,7 +9,12 @@
 ### html ###
 Alle core functionaliteiten werken. Het formulier is duidelijk en de gebruiker kan het invullen.
 
-### html ###
+### css ###
+Het is nu gestyled en een stuk meer gebruikers vriendelijk. Er zit verduidelijking waar je in het formulier bezig ben door focus states.
+
+### js ###
+De volledige experience. Het maakt gebruik van local storage en extra validation. 
+
 
 ## Testverslag:
 
