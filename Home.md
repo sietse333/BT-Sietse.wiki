@@ -15,10 +15,13 @@ Het is nu gestyled en een stuk meer gebruikers vriendelijk. Er zit verduidelijki
 ### js ###
 De volledige experience. Het maakt gebruik van local storage en extra validation. 
 
+## Progressive enhancement:
+Naast de core functionaliteiten zijn er ook nog wat extra dingen toegevoegd waar je javascript voor nodig hebt.
+
 
 ## Testverslag:
 
-### Getest op: safari modern en oud, revolution, Chrome, Samsung internet en firefox
+### Getest op: safari modern en oud, revolution, Chrome, Samsung internet en Firefox
 
 gradients werken niet op hele oude safari (3.1 3.2) dus ik moest een andere background gebruiken if not supported. Ook werkt required niet op oude safari browsers (3.1 4.0) dus heb ik een stukje javascript validatie geschreven die een waarschuwing stuurt als je een vakje niet hebt ingevuld. 
 
@@ -28,6 +31,8 @@ Ik maak gebruik van outlines om te laten zien op welk element je bent gefocust. 
 
 Op oude safari werkt required niet voor form validation. Hiervoor heb ik een stukje javascript geschreven die checkt of alle forms zijn ingevuld. Zo niet krijg je een bericht dat zegt dat je alle vakjes moet invullen. 
 
-Op die oude toestellen is het scherm heel klein dus daar heb ik mijn form op moeten aanpassen.
+Op die oude toestellen is het scherm heel klein dus daar heb ik mijn form op moeten aanpassen. Het probleem was dat de font veel te groot was voor kleinere schermen.
+
+De legend in een fieldset wordt niet gecentreerd in een firefox browser doormiddel van text-align: center. Dus heb ik er margin: auto op gezet zodat het op alle browsers er netjes uitziet.
 
 
