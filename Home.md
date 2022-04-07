@@ -7,6 +7,10 @@
 ## Progressive enhancement
 Progressive enhancement zorgt ervoor dat je een website altijd kan gebruiken maakt niet uit wat er gebeurt. Het is een website opbouwen uit verschillende lagen. Eerst starten met een sterke html kern. Wanneer alle core functionaliteiten goed werken voeg je de css laag toe. Dit zorgt ervoor dat de website er goed en duidelijk uitziet zodat de gebruiker direct weet waar hij/zij moet zoeken. Daarna voeg je Javascript toe voor extra functionaliteiten zoals animaties en interactieve elementen zodat de pagina nog fijner is te gebruiken. Dit zorgt voor een sterke en stabiele website. Al heeft een gebruiker bijvoorbeeld javascript of css uitstaan zal de pagina nog steeds bruikbaar zijn.
 
+Wat enhancements die ik heb toegevoegd in de javascript zijn:
+- Validity checker voor de form.
+- Local storage zodat als de gebruiker de pagina reset er nog wat informatie staat.
+
 ## De lagen in actie:
 
 ### html ###
@@ -17,10 +21,6 @@ Het is nu gestyled en een stuk meer gebruikers vriendelijk. Er zit verduidelijki
 
 ### js ###
 De volledige experience. Het maakt gebruik van local storage en extra validation. 
-
-## Progressive enhancement:
-Naast de core functionaliteiten zijn er ook nog wat extra dingen toegevoegd waar je javascript voor nodig hebt.
-
 
 ## Testverslag:
 
