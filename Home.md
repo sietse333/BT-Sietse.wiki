@@ -4,6 +4,9 @@
 
 ![20220407_112548](https://user-images.githubusercontent.com/43068118/162172905-a954e99e-4054-4771-82f9-fdea92268045.jpg)
 
+## Progressive enhancement
+Progressive enhancement zorgt ervoor dat je een website altijd kan gebruiken maakt niet uit wat er gebeurt. Het is een website opbouwen uit verschillende lagen. Eerst starten met een sterke html kern. Wanneer alle core functionaliteiten goed werken voeg je de css laag toe. Dit zorgt ervoor dat de website er goed en duidelijk uitziet zodat de gebruiker direct weet waar hij/zij moet zoeken. Daarna voeg je Javascript toe voor extra functionaliteiten zoals animaties en interactieve elementen zodat de pagina nog fijner is te gebruiken. Dit zorgt voor een sterke en stabiele website. Al heeft een gebruiker bijvoorbeeld javascript of css uitstaan zal de pagina nog steeds bruikbaar zijn.
+
 ## De lagen in actie:
 
 ### html ###
