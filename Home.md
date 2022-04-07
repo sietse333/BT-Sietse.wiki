@@ -4,6 +4,12 @@
 
 ![20220407_112548](https://user-images.githubusercontent.com/43068118/162172905-a954e99e-4054-4771-82f9-fdea92268045.jpg)
 
+## De lagen in actie:
+
+### html ###
+Alle core functionaliteiten werken. Het formulier is duidelijk en de gebruiker kan het invullen.
+
+### html ###
 
 ## Testverslag:
 
