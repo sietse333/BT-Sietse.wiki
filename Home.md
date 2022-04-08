@@ -20,7 +20,7 @@ Alle core functionaliteiten werken. Het formulier is duidelijk en de gebruiker k
 Het is nu gestyled en een stuk meer gebruikers vriendelijk. Er zit verduidelijking waar je in het formulier bezig ben door focus states.
 
 ### js ###
-De volledige experience. Het maakt gebruik van local storage en extra validation. 
+De volledige experience. Het maakt gebruik van local storage en extra validation. Hier heb ik ook feature detection op toegepast al wordt het niet ondersteund op oudere browsers
 
 ## Testverslag:
 
